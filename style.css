@@ -1,0 +1,416 @@
+/* =====================================
+   GENERAL WEBSITE STYLE
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8dcc5;
+    color: #493526;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 20px;
+    animation: fadeIn 0.8s ease;
+}
+
+.page.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   COLOURS AND TYPOGRAPHY
+===================================== */
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    font-weight: normal;
+    color: #693b3b;
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+h2 {
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.small-heading {
+    color: #96764d;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+}
+
+/* =====================================
+   PAGE ONE: BOOK COVER
+===================================== */
+
+.book-cover {
+    width: 100%;
+    max-width: 650px;
+    min-height: 650px;
+    padding: 65px 35px;
+    border: 1px solid #b69b70;
+    outline: 5px double #b69b70;
+    outline-offset: 7px;
+    background:
+        linear-gradient(rgba(255, 250, 235, 0.83),
+        rgba(255, 250, 235, 0.83)),
+        repeating-linear-gradient(
+            0deg,
+            #e8dcc5,
+            #e8dcc5 2px,
+            #e2d3b9 3px
+        );
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 12px 30px rgba(70, 45, 25, 0.15);
+}
+
+.book-cover h2 {
+    color: #785c43;
+    font-size: 1.2rem;
+}
+
+.ornament {
+    font-size: 2rem;
+    color: #a8844d;
+    margin: 28px 0;
+}
+
+.greeting {
+    max-width: 470px;
+    font-size: 1.05rem;
+    margin-bottom: 25px;
+}
+
+.surprise-text {
+    font-style: italic;
+    color: #855050;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.main-button {
+    background-color: #713f43;
+    color: #fff8eb;
+    border: 1px solid #a67d55;
+    padding: 13px 32px;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 20px;
+}
+
+.main-button:hover {
+    background-color: #4e292d;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(70, 35, 35, 0.2);
+}
+
+/* =====================================
+   PAGE TWO: ENVELOPE COLLECTION
+===================================== */
+
+#page2 {
+    align-items: flex-start;
+}
+
+.content {
+    width: 100%;
+    max-width: 950px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.intro {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    color: #725941;
+}
+
+.envelope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 700px;
+}
+
+.envelope {
+    min-height: 150px;
+    padding: 25px 15px;
+    background: #f5ead4;
+    border: 1px solid #c5a77c;
+    box-shadow: 0 5px 12px rgba(65, 43, 25, 0.12);
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.envelope:hover {
+    transform: translateY(-6px) rotate(-1deg);
+    box-shadow: 0 9px 18px rgba(65, 43, 25, 0.2);
+}
+
+.envelope::before {
+    content: "✉";
+    display: block;
+    color: #8b4949;
+    font-size: 2.3rem;
+    margin-bottom: 12px;
+}
+
+.envelope h3 {
+    font-size: 1rem;
+    color: #693b3b;
+    font-weight: normal;
+}
+
+.envelope p {
+    color: #96764d;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+/* =====================================
+   OPEN LETTER
+===================================== */
+
+.letter-display {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 45px 30px;
+    background-color: #fff7e8;
+    border: 1px solid #c5a77c;
+    box-shadow: 0 8px 20px rgba(65, 43, 25, 0.12);
+    animation: fadeIn 0.6s ease;
+}
+
+.letter-display h2 {
+    color: #713f43;
+    margin-bottom: 25px;
+}
+
+.letter-display p {
+    white-space: pre-line;
+    text-align: left;
+    line-height: 2;
+    font-size: 1.05rem;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =====================================
+   ENDING MESSAGE
+===================================== */
+
+.ending-message {
+    max-width: 650px;
+    margin: 70px auto 30px;
+    padding: 40px 25px;
+    border-top: 1px solid #b69b70;
+    text-align: center;
+}
+
+.ending-message p {
+    font-size: 1.15rem;
+    font-style: italic;
+    color: #693b3b;
+}
+
+/* =====================================
+   PAGE THREE: RECORD PLAYER
+===================================== */
+
+.final-page {
+    padding: 30px 0;
+}
+
+.record-player {
+    margin: 50px auto;
+    padding: 35px 20px;
+    max-width: 450px;
+    background-color: #f5ead4;
+    border: 1px solid #c5a77c;
+    box-shadow: 0 8px 20px rgba(65, 43, 25, 0.12);
+}
+
+.record {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #352b2b 0px,
+        #352b2b 3px,
+        #493939 4px,
+        #352b2b 6px
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}
+
+.record-center {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: #a34e52;
+    color: #fcebd5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.record.playing {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#player-message {
+    font-size: 0.9rem;
+    color: #896d50;
+    margin-top: 20px;
+}
+
+/* =====================================
+   BIRTHDAY SURPRISE
+===================================== */
+
+.birthday-surprise {
+    position: relative;
+    overflow: hidden;
+    padding: 35px 15px;
+    margin: 35px auto;
+    max-width: 600px;
+    background-color: #fff4df;
+    border: 1px solid #c5a77c;
+    animation: fadeIn 1s ease;
+}
+
+.cake {
+    font-size: 5rem;
+    margin-bottom: 15px;
+    animation: cakePop 0.8s ease;
+}
+
+@keyframes cakePop {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.birthday-surprise h2 {
+    color: #713f43;
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   CONFETTI
+===================================== */
+
+.confetti-piece {
+    position: absolute;
+    top: -15px;
+    width: 9px;
+    height: 14px;
+    animation: fall 3s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(500px) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* =====================================
+   MOBILE FRIENDLY DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+    .page {
+        padding: 25px 15px;
+    }
+
+    .book-cover {
+        min-height: 570px;
+        padding: 40px 22px;
+    }
+
+    .envelope-grid {
+        gap: 12px;
+    }
+
+    .envelope {
+        min-height: 135px;
+        padding: 20px 8px;
+    }
+
+    .envelope h3 {
+        font-size: 0.9rem;
+    }
+
+    .letter-display {
+        padding: 30px 22px;
+    }
+
+    .record {
+        width: 160px;
+        height: 160px;
+    }
+}
