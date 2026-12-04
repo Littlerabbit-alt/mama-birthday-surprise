@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Mama, With Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE 1: BIRTHDAY GREETING -->
+    <section id="page1" class="page active">
+        <div class="book-cover">
+            <p class="small-heading">A little something, just for you</p>
+
+            <h1>Happy Birthday, Mama!</h1>
+
+            <h2>To the most beautiful woman in the world.</h2>
+
+            <div class="ornament">✦ ❧ ✦</div>
+
+            <p class="greeting">
+                Born on Christmas Eve, because apparently arriving as the
+                greatest gift of the season wasn't dramatic enough.
+                Couldn't just let Christmas have all the attention, could you?
+            </p>
+
+            <p class="surprise-text">
+                Your little birthday surprise awaits...
+            </p>
+
+            <button class="main-button" onclick="goToPage('page2')">
+                ENTER
+            </button>
+        </div>
+    </section>
+
+
+    <!-- PAGE 2: TEN LOVE LETTERS -->
+    <section id="page2" class="page">
+        <div class="content">
+            <p class="small-heading">A collection of little reminders</p>
+
+            <h1>A Few Words, Just for You</h1>
+
+            <p class="intro">
+                I could write you one long letter, but where's the fun in that?
+                Open a few envelopes instead.
+            </p>
+
+            <!-- Envelopes will be created here -->
+            <div id="envelope-container" class="envelope-grid"></div>
+
+            <!-- The selected letter appears here -->
+            <div id="letter-display" class="letter-display hidden">
+                <h2 id="letter-title"></h2>
+                <p id="letter-message"></p>
+
+                <button class="main-button" onclick="closeLetter()">
+                    BACK TO ENVELOPES
+                </button>
+            </div>
+
+            <div class="ending-message">
+                <p>
+                    Where do you think you're going, Mama?
+                    You didn't think that was all, did you?
+                    We're not done yet!
+                </p>
+
+                <button class="main-button" onclick="goToPage('page3')">
+                    ENTER
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PAGE 3: THE FINAL SURPRISE -->
+    <section id="page3" class="page">
+        <div class="content final-page">
+            <p class="small-heading">A little something from me to you</p>
+
+            <h1>One Last Thing, Mama...</h1>
+
+            <p class="intro">
+                Some wishes are better heard than read.
+            </p>
+
+            <!-- Temporary audio player until the recording is ready -->
+            <div class="record-player">
+                <div class="record">
+                    <div class="record-center">♥</div>
+                </div>
+
+                <button id="play-button" class="main-button"
+                    onclick="playSurprise()">
+                    PLAY MY MESSAGE
+                </button>
+
+                <p id="player-message">
+                    Your special message is waiting...
+                </p>
+            </div>
+
+            <!-- Birthday surprise appears when the button is pressed -->
+            <div id="birthday-surprise" class="birthday-surprise hidden">
+                <div class="cake">🎂</div>
+                <h2>Happy 49th Birthday, Mama!</h2>
+                <p>May your day be as wonderful as you are. ❤️</p>
+                <div id="confetti-container"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
